@@ -1,0 +1,214 @@
+/* Frontend CSS */
+
+.msfb-form-wrapper {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.msfb-form-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.msfb-form-title {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.msfb-form-description {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.msfb-progress-bar {
+    height: 4px;
+    background: #e0e0e0;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.msfb-progress-fill {
+    height: 100%;
+    background: #0073aa;
+    transition: width 0.3s ease;
+}
+
+.msfb-form-steps {
+    min-height: 300px;
+}
+
+.msfb-form-step {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.msfb-step-title {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.msfb-form-fields {
+    margin-bottom: 20px;
+}
+
+.msfb-form-field-group {
+    margin-bottom: 20px;
+}
+
+.msfb-form-field-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+    font-size: 14px;
+}
+
+.msfb-form-field-group input[type="text"],
+.msfb-form-field-group input[type="email"],
+.msfb-form-field-group input[type="tel"],
+.msfb-form-field-group input[type="number"],
+.msfb-form-field-group input[type="date"],
+.msfb-form-field-group textarea,
+.msfb-form-field-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: #fff;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.msfb-form-field-group input:focus,
+.msfb-form-field-group textarea:focus,
+.msfb-form-field-group select:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.1);
+}
+
+.msfb-form-field-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.msfb-radio-group,
+.msfb-checkbox-group {
+    margin-top: 10px;
+}
+
+.msfb-radio-label,
+.msfb-checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.msfb-radio-label input,
+.msfb-checkbox-label input {
+    margin-right: 8px;
+    margin-top: 3px;
+    cursor: pointer;
+}
+
+.required {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.msfb-form-navigation {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.msfb-btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.msfb-prev-btn,
+.msfb-next-btn {
+    background: #0073aa;
+    color: white;
+}
+
+.msfb-prev-btn:hover,
+.msfb-next-btn:hover {
+    background: #005a87;
+}
+
+.msfb-submit-btn {
+    background: #28a745;
+    color: white;
+}
+
+.msfb-submit-btn:hover {
+    background: #218838;
+}
+
+.msfb-success-message {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 15px;
+    border-radius: 3px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Error styling */
+.msfb-form-field-group input.error,
+.msfb-form-field-group select.error,
+.msfb-form-field-group textarea.error {
+    border-color: #dc3545;
+    background-color: #fff5f5;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .msfb-form-container {
+        padding: 20px;
+    }
+    
+    .msfb-form-title {
+        font-size: 20px;
+    }
+    
+    .msfb-form-navigation {
+        flex-direction: column;
+    }
+    
+    .msfb-btn {
+        width: 100%;
+    }
+}
